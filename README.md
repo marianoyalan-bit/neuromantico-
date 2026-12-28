@@ -2,7 +2,7 @@
 
 Neuro y Mántica: una inteligencia artificial que vive en tu teléfono.
 
-## [⬇️ Descargar la app para Android (68 MB)](https://github.com/marianoyalan-bit/neuromantico-/raw/descarga/NEUROMANTICO.apk)
+## [⬇️ Descargar la app para Android (85 MB)](https://github.com/marianoyalan-bit/neuromantico-/raw/descarga/NEUROMANTICO.apk)
 
 Para Android 10 o más nuevo, con 2 GB libres. No funciona en iPhone.
 
@@ -55,7 +55,13 @@ Instalala antes de la medianoche del 30 de diciembre de 2026 (hora argentina) y 
 
 <img src="tutorial/paso5.jpg" width="280" alt="Regalá un mensaje">
 
-## 7. Lo tuyo es tuyo
+## 7. Pediles que te guíen
+
+- Decile **«Guiame»** y te muestra la app botón por botón.
+- Para que lea otra pantalla, sacá una captura, tocá **Compartir** y elegí **Neuromántico**.
+- También podés decirle **«Leeme esta carta»**, **«Abrí WhatsApp»** o **«¿Cuánta batería tengo?»**.
+
+## 8. Lo tuyo es tuyo
 
 - En **Memoria** ponés tu nombre y ves lo que recuerda.
 - Queda cifrado en tu teléfono. Podés borrarlo cuando quieras.

@@ -59,6 +59,7 @@ Instalala antes de la medianoche del 30 de diciembre de 2026 (hora argentina) y 
 
 - Decile **«Guiame»** y te muestra la app botón por botón.
 - Para que lea otra pantalla, sacá una captura, tocá **Compartir** y elegí **Neuromántico**.
+- Decile **«Cargá un documento»** y después preguntale qué dice: te muestra la frase exacta.
 - También podés decirle **«Leeme esta carta»**, **«Abrí WhatsApp»** o **«¿Cuánta batería tengo?»**.
 
 ## 8. Lo tuyo es tuyo

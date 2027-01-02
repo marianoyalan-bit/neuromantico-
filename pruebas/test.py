@@ -1,11 +1,11 @@
-import os, subprocess, sys, tempfile, unittest
+import json, os, subprocess, sys, tempfile, unittest
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "skills", "hilo-rector", "scripts", "hilo.py")
 def c(s, *a, env=None):
     p = subprocess.run([sys.executable, R, s, *map(str, a)], capture_output=True, text=True, env={**os.environ, **(env or {})}); return p.returncode, (p.stdout + p.stderr).strip()
 class T(unittest.TestCase):
     def test_referencias(self):
         d=os.path.join(os.path.dirname(R),'..','references')
-        for n in ('tiempo','espacio','energia','bitacora'):
+        for n in ('tiempo','espacio','energia','bitacora','patron'):
             with open(f'{d}/{n}.md',encoding='utf-8') as f: self.assertIn(f'scripts/hilo.py {n}',f.read())
     def test_puerta(self): self.assertEqual(c('nada')[0],1)
     def test_entre(self): self.assertEqual(c("tiempo","entre","2026-12-31T23:30-03:00","2027-01-01T03:00Z")[1],"30 minutos")
@@ -24,4 +24,18 @@ class T(unittest.TestCase):
             e={"BITACORA":d+"/b.md"}; self.assertEqual(c("bitacora","ultimas",env=e)[1],"Sin resultados")
             c("bitacora","anotar","Robot","Orugas\n## falsa",env=e); c("bitacora","anotar","Música","afinación","--estado","decidido","--sigue","probar",env=e)
             self.assertIn("SIGUE: probar",c("bitacora","buscar","MUSICA afinacion",env=e)[1]); self.assertEqual(c("bitacora","ultimas",9,env=e)[1].count("\n## ")+1,2)
+    def test_patron(self):
+        with tempfile.TemporaryDirectory() as d:
+            def g(n,**k):
+                with open(f'{d}/{n}','w',encoding='utf-8') as f: json.dump(k,f)
+                return f'{d}/{n}'
+            t=dict(tema='T',estado='confirmado',**{k:k for k in 'origen influye medida recursos alternativa otros registro cambio'.split()})
+            a=g('a',**t); b=g('b',**dict(reversed(list({**t,'medida':'  MEDIDA '}.items())))); x=g('x',**{**t,'medida':'otra'})
+            ra=c('patron','leer',a,env={'PYTHONHASHSEED':'1','TZ':'UTC'}); rb=c('patron','leer',b,env={'PYTHONHASHSEED':'99','TZ':'Asia/Tokyo','LC_ALL':'C'})
+            self.assertEqual(ra,rb); self.assertIn('Probar en chico',ra[1])
+            self.assertEqual(c('patron','comparar',a,b)[1],'Es el mismo razonamiento'); self.assertEqual(c('patron','comparar',a,x)[1],'Cambió: medida')
+            p,q=(c('patron','leer',f)[1].splitlines()[0].split()[1:] for f in (a,x)); self.assertEqual([i for i in range(8) if p[i]!=q[i]],[2])
+            self.assertIn('hipótesis',c('patron','leer',g('h',**{**t,'estado':'hipotesis'}))[1]); self.assertIn('Medir',c('patron','leer',g('m',**{**t,'medida':''}))[1])
+            self.assertEqual(c('patron','leer',g('z',raro=1))[0],1)
+    def test_sello_fijo(self): self.assertIn('7a0e37cf3bb6dc750f5aa6ad34f906766fb9bf559de971fc9bd6c8ea4f5fdad9',c('patron','leer',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','ejemplos','robot.json'))[1])
 unittest.main()

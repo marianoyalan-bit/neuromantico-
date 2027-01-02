@@ -11,6 +11,9 @@ Parte de **Neuromántico**. Un solo skill libre para Claude, **hilo-rector**, y 
 | **energia** | Batería, consumo, autonomía y movimiento |
 | **bitacora** | Anota con fecha, busca y nunca borra |
 | **hilo** | Retoma dónde quedó cada proyecto y cómo se relacionan |
+| **patron** | Ocho preguntas: las mismas respuestas dan siempre la misma combinación y el mismo próximo paso |
+
+![Patrón del ejemplo](ejemplos/robot.svg)
 
 ## El lector
 

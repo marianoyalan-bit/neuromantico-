@@ -1,6 +1,6 @@
 ---
 name: hilo-rector
-description: 'Un solo skill para no perder el hilo: reloj, espacio, energía y bitácora. Usar cuando la persona diga "hilo rector", "bitácora", "dónde quedamos", "retomemos", "anotá", "qué habíamos decidido", "cuánto pasó", "cuánto falta", "a qué distancia", "para dónde", "cuánto dura la batería" o "cuánto consume", vuelva después de un corte o pegue una LECTURA del lector.'
+description: 'Un solo skill para no perder el hilo: reloj, espacio, energía, bitácora y patrón de razonamiento. Usar cuando la persona diga "hilo rector", "bitácora", "dónde quedamos", "retomemos", "anotá", "qué habíamos decidido", "cuánto pasó", "cuánto falta", "a qué distancia", "para dónde", "cuánto dura la batería" "cuánto consume", "pensemos esto", "el patrón" o "la combinación", vuelva después de un corte o pegue una LECTURA del lector.'
 ---
 
 # Hilo rector
@@ -15,6 +15,7 @@ Tiempo, espacio, energía y memoria, en un solo lugar. Usá sólo la parte que h
 | quiere distancia, rumbo o posición | `references/espacio.md` | `python3 scripts/hilo.py espacio eco SEGUNDOS` |
 | habla de batería, consumo o movimiento | `references/energia.md` | `python3 scripts/hilo.py energia bateria V AH W` |
 | quiere anotar o encontrar algo | `references/bitacora.md` | `python3 scripts/hilo.py bitacora ultimas 5` |
+| quiere pensar un problema con método o comparar dos razonamientos | `references/patron.md` | `python3 scripts/hilo.py patron leer ARCHIVO` |
 
 Sin consola, seguí las mismas reglas y hacé la cuenta a la vista.
 

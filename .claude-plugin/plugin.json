@@ -1,0 +1,12 @@
+{
+  "name": "hilo-rector",
+  "version": "0.2.1",
+  "description": "Un solo skill para no perder el hilo: tiempo, espacio, energía y bitácora.",
+  "license": "MIT",
+  "keywords": [
+    "tiempo",
+    "espacio",
+    "energia",
+    "sensores"
+  ]
+}

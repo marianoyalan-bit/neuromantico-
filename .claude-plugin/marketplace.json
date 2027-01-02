@@ -1,0 +1,13 @@
+{
+  "name": "hilo-rector",
+  "owner": {
+    "name": "Comunidad"
+  },
+  "plugins": [
+    {
+      "name": "hilo-rector",
+      "source": "./",
+      "description": "Un solo skill para no perder el hilo: tiempo, espacio, energía y bitácora."
+    }
+  ]
+}

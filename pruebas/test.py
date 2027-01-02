@@ -37,5 +37,5 @@ class T(unittest.TestCase):
             p,q=(c('patron','leer',f)[1].splitlines()[0].split()[1:] for f in (a,x)); self.assertEqual([i for i in range(8) if p[i]!=q[i]],[2])
             self.assertIn('hipótesis',c('patron','leer',g('h',**{**t,'estado':'hipotesis'}))[1]); self.assertIn('Medir',c('patron','leer',g('m',**{**t,'medida':''}))[1])
             self.assertEqual(c('patron','leer',g('z',raro=1))[0],1)
-    def test_sello_fijo(self): self.assertIn('7a0e37cf3bb6dc750f5aa6ad34f906766fb9bf559de971fc9bd6c8ea4f5fdad9',c('patron','leer',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','ejemplos','robot.json'))[1])
+    def test_sello_fijo(self): self.assertIn('465f413f5e5f6f0dc4ae35da58c00250410382f718de46c3d998c66d65cd6810',c('patron','leer',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','ejemplos','robot.json'))[1])
 unittest.main()

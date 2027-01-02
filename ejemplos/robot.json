@@ -1,1 +1,12 @@
-{"tema":"Robot con orugas","estado":"confirmado","origen":"Dos patinetas eléctricas con motores independientes, a la vista","influye":"Peso, piso y roce de las orugas","medida":"","recursos":"Motores, baterías, cámaras y celulares viejos","alternativa":"Chasis chico con motores comunes","otros":"","registro":"Lista de piezas revisada una por una","cambio":""}
+{
+ "tema": "Robot con orugas",
+ "estado": "contado",
+ "origen": "Dos patinetas eléctricas con motores independientes",
+ "influye": "",
+ "medida": "",
+ "recursos": "Motores, baterías, cámaras y celulares viejos",
+ "alternativa": "",
+ "otros": "",
+ "registro": "",
+ "cambio": ""
+}
